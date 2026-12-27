@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Still timer modes and ambient audio overview">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2D6A4F" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#2D6A4F" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#2D6A4F" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" rx="22" fill="#F4F1EA" stroke="#E2DDD2" stroke-width="1.5"/>
+
+  <!-- Card 1: Focus -->
+  <g transform="translate(28, 28)">
+    <rect width="270" height="204" rx="18" fill="#FFFFFF" stroke="#E4DFD5"/>
+    <rect x="20" y="20" width="68" height="24" rx="12" fill="#2D6A4F" fill-opacity="0.12"/>
+    <text x="54" y="36" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#2D6A4F">MODE 1</text>
+    <text x="20" y="88" font-family="JetBrains Mono, monospace" font-size="40" font-weight="700" letter-spacing="-1.5" fill="#18181B">25:00</text>
+    <text x="20" y="118" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#18181B">Deep Focus</text>
+    <text x="20" y="142" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#64646C">Calming sage palette with</text>
+    <text x="20" y="160" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#64646C">drift-free background timing.</text>
+    <rect x="20" y="180" width="230" height="5" rx="2.5" fill="#EAE7E0"/>
+    <rect x="20" y="180" width="168" height="5" rx="2.5" fill="#2D6A4F"/>
+  </g>
+
+  <!-- Card 2: Short Break -->
+  <g transform="translate(318, 28)">
+    <rect width="270" height="204" rx="18" fill="#FFFFFF" stroke="#E4DFD5"/>
+    <rect x="20" y="20" width="68" height="24" rx="12" fill="#B45309" fill-opacity="0.12"/>
+    <text x="54" y="36" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#B45309">MODE 2</text>
+    <text x="20" y="88" font-family="JetBrains Mono, monospace" font-size="40" font-weight="700" letter-spacing="-1.5" fill="#18181B">05:00</text>
+    <text x="20" y="118" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#18181B">Short Break</text>
+    <text x="20" y="142" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#64646C">Warm amber shift to reset</text>
+    <text x="20" y="160" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#64646C">eyes, water, and posture.</text>
+    <rect x="20" y="180" width="230" height="5" rx="2.5" fill="#EAE7E0"/>
+    <rect x="20" y="180" width="102" height="5" rx="2.5" fill="#B45309"/>
+  </g>
+
+  <!-- Card 3: Long Break -->
+  <g transform="translate(608, 28)">
+    <rect width="270" height="204" rx="18" fill="#FFFFFF" stroke="#E4DFD5"/>
+    <rect x="20" y="20" width="68" height="24" rx="12" fill="#1D4ED8" fill-opacity="0.11"/>
+    <text x="54" y="36" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#1D4ED8">MODE 3</text>
+    <text x="20" y="88" font-family="JetBrains Mono, monospace" font-size="40" font-weight="700" letter-spacing="-1.5" fill="#18181B">15:00</text>
+    <text x="20" y="118" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#18181B">Long Break</text>
+    <text x="20" y="142" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#64646C">Auto-suggested after every</text>
+    <text x="20" y="160" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#64646C">completed 4-session cycle.</text>
+    <rect x="20" y="180" width="230" height="5" rx="2.5" fill="#EAE7E0"/>
+    <rect x="20" y="180" width="210" height="5" rx="2.5" fill="#1D4ED8"/>
+  </g>
+
+  <!-- Card 4: Ambient Audio Engine -->
+  <g transform="translate(898, 28)">
+    <rect width="274" height="204" rx="18" fill="#181A1D" stroke="#2A2E35"/>
+    <rect x="20" y="20" width="96" height="24" rx="12" fill="#52B788" fill-opacity="0.18"/>
+    <text x="68" y="36" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#52B788">WEB AUDIO</text>
+    <text x="20" y="76" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#F4F4F5">Ambient Engine</text>
+    <text x="20" y="98" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#9A9CA5">Zero MP3 downloads —</text>
+    <text x="20" y="116" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" fill="#9A9CA5">synthesized live in browser.</text>
+
+    <!-- Animated equalizer bars -->
+    <g transform="translate(22, 148)" fill="#52B788">
+      <rect x="0" y="12" width="8" height="16" rx="4"><animate attributeName="height" values="10;28;14;10" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="20;2;16;20" dur="1.8s" repeatCount="indefinite"/></rect>
+      <rect x="16" y="4" width="8" height="24" rx="4"><animate attributeName="height" values="26;12;28;26" dur="2.1s" repeatCount="indefinite"/><animate attributeName="y" values="4;18;2;4" dur="2.1s" repeatCount="indefinite"/></rect>
+      <rect x="32" y="10" width="8" height="18" rx="4"><animate attributeName="height" values="14;30;12;14" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y" values="16;0;18;16" dur="1.6s" repeatCount="indefinite"/></rect>
+      <rect x="48" y="6" width="8" height="22" rx="4"><animate attributeName="height" values="22;8;24;22" dur="2.3s" repeatCount="indefinite"/><animate attributeName="y" values="8;22;6;8" dur="2.3s" repeatCount="indefinite"/></rect>
+      <rect x="64" y="14" width="8" height="14" rx="4"><animate attributeName="height" values="12;24;10;12" dur="1.9s" repeatCount="indefinite"/><animate attributeName="y" values="18;6;20;18" dur="1.9s" repeatCount="indefinite"/></rect>
+    </g>
+    <text x="112" y="168" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#D4D4D8">Brown · Rain</text>
+    <text x="112" y="185" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#71717A">C5–E5–G5 Chime</text>
+  </g>
+</svg>
